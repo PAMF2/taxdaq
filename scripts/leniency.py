@@ -305,7 +305,7 @@ data = {
     "currency": "BRL",
     "unit": "Brazilian reais, two decimal places. Agreed amounts and principal paid are in the prices of the signing date. Payments are the cash paid on their date.",
     "kinds": {
-        "returned": "Paid to a public body or fund that the panel names as the recipient of its own money.",
+        "returned": "Paid to a public body or fund that the panel names as the recipient.",
         "penalty": "Fine paid to the federal Treasury. It is not money coming back.",
         "court_account": "Deposited in a court account. The panel does not say who received it.",
         "adjustment": "Accounting entry for inflation. Not a payment.",

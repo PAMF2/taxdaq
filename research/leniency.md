@@ -2,7 +2,7 @@
 
 Verified on 30 December 2026. This is a second slice for [issue 6](https://github.com/Tokens4Humanity/taxdaq/issues/6), which asks how much money has actually come back. The [first check](cases.md) traced two cases by hand. This one takes a whole official list: every leniency agreement signed by Brazil’s Comptroller General (CGU) and Attorney General (AGU), with the amount agreed and each payment. `data/leniency.json` holds 38 agreements and 532 payments. No page uses the file yet.
 
-A leniency agreement is a signed settlement under Brazil’s anti-corruption law. A company admits the acts, cooperates and agrees to pay. The State publishes the company, the amount and the payments, so nothing in the file is a claim of ours.
+A leniency agreement is a signed settlement under Brazil’s anti-corruption law. A company admits the acts, cooperates and agrees to pay. The State publishes the company, the amount, the payments and their recipients, so no name or figure in the file is a claim of ours. One thing is ours: the classing of each recipient as returned, penalty or court account, described under Rules.
 
 ## What the data supports
 
@@ -14,6 +14,7 @@ All amounts are in Brazilian reais. The panel was refreshed on 30 December 2026.
 | Principal recorded as paid                               | R$ 11,090,809,997.32 | 54.9% |
 | Principal not yet paid                                   |  R$ 9,102,582,412.18 | 45.1% |
 
+- **Unpaid principal.** It is R$ 49.74 more than agreed minus paid, because four agreements show principal slightly above the amount agreed and their balance is held at zero.
 - **Status.** 25 agreements are marked settled and 12 in progress. One has no status in the source, so it is counted as unknown.
 - **The 12 in progress** agreed R$ 14,481,788,194.66 and have R$ 5,379,205,782.55 of principal recorded as paid, which is 37.1%.
 - **Five agreements hold 76.7% of the unpaid principal**, R$ 6,977,332,948.07. One of the five, signed on 28 December 2022, has no payment on record.
